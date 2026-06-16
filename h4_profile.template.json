@@ -1,0 +1,77 @@
+{
+  "_schema": "pil.h4_profile.v1",
+  "_description": "Your identity profile. The system scores everything against this. Edit manually. Never auto-learned.",
+  
+  "mission": "REPLACE: Your one-sentence mission",
+  
+  "belief_claims": [
+    "REPLACE: Your first core belief statement",
+    "REPLACE: Your second core belief statement",
+    "Keep each claim to one sentence",
+    "30-50 claims is the sweet spot",
+    "These are what the conviction engine checks against"
+  ],
+
+  "priorities": {
+    "today": ["REPLACE: Today's single priority"],
+    "this_week": ["REPLACE: This week's focus"],
+    "this_month": ["REPLACE: This month's goal"],
+    "ongoing": ["REPLACE: Ongoing projects"]
+  },
+
+  "pushback_rules": [
+    "Flag when weekly priority gets less than 2 hours",
+    "Flag emails sent after midnight",
+    "Flag when YouTube exceeds 1 hour without research classification",
+    "REPLACE: Add your own pushback rules"
+  ],
+
+  "connection_domains": [
+    "REPLACE: Domain A ↔ Domain B",
+    "These tell the system where to look for cross-domain bridges"
+  ],
+
+  "keyword_seeds": [
+    "REPLACE", "WITH", "YOUR", "KEY", "TERMS",
+    "These drive the fast relevance scoring"
+  ],
+
+  "capture_rules": {
+    "clipboard": true,
+    "activitywatch": true,
+    "screenshots": false,
+    "browser_history": false,
+    "email": false
+  },
+
+  "privacy_rules": {
+    "raw_event_retention_days": 30,
+    "digest_retention_days": 365,
+    "redact_patterns": [],
+    "excluded_apps": [],
+    "excluded_domains": []
+  },
+
+  "dashboard_lenses": {
+    "intake": {
+      "goal": "show what entered my world today",
+      "weights": { "recency": 0.40, "source_diversity": 0.30, "classification_needed": 0.30 }
+    },
+    "daily_digest": {
+      "goal": "summarize what mattered today",
+      "weights": { "identity_alignment": 0.30, "session_relevance": 0.25, "novelty": 0.15, "connection_potential": 0.15, "urgency": 0.10, "risk": 0.05 }
+    },
+    "framework": {
+      "goal": "advance long-term research coherence",
+      "weights": { "identity_alignment": 0.35, "concept_connection": 0.25, "contradiction": 0.20, "source_quality": 0.10, "novelty": 0.10 }
+    },
+    "work": {
+      "goal": "surface obligations and business risk",
+      "weights": { "deadline": 0.30, "client_importance": 0.25, "unanswered_message": 0.20, "money_risk": 0.15, "identity_alignment": 0.05, "novelty": 0.05 }
+    },
+    "command": {
+      "goal": "system status and launch pad",
+      "weights": { "service_health": 0.50, "priority_alignment": 0.30, "comms_check": 0.20 }
+    }
+  }
+}

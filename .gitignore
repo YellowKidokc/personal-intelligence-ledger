@@ -1,0 +1,43 @@
+# Data
+data/*.db
+data/*.sqlite
+data/*.vec
+*.embedding
+
+# Models (too large for git)
+models/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# User profile (contains personal beliefs - never commit)
+h4_profile.json
+
+# Dashboard data (generated)
+dashboard/data/*.json
+
+# Logs
+*.log
